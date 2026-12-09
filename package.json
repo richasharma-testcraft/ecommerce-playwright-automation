@@ -1,0 +1,17 @@
+{
+  "name": "ecommerce-automation-framework",
+  "version": "1.0.0",
+  "description": "This project is a professional End-to-End E-Commerce QA Automation Framework built using Playwright and TypeScript.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11"
+  }
+}
