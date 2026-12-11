@@ -1,78 +1,101 @@
-# Test Cases: Automation Exercise
+# Test Cases: Practice Software Testing (Toolshop)
 
+**Application:** https://practicesoftwaretesting.com/
 **Priority:** P1 = critical, P2 = important, P3 = nice to have
 **Type:** Pos = positive, Neg = negative
-**Status:** all cases start as "Planned" and will change to "Automated" as scripts are written.
+**Status:** all cases start as "Planned" and change to "Automated" as scripts are written.
+**Test data:** only dummy data is used. Exact error messages are confirmed on the site while writing each test.
 
-## 1. Authentication
-
-| ID | Scenario | Type | Priority | Expected Result | Status |
-|---|---|---|---|---|---|
-| TC-001 | Register a new user with valid details | Pos | P1 | "ACCOUNT CREATED!" shown, user logged in | Planned |
-| TC-002 | Login with correct email and password | Pos | P1 | "Logged in as username" shown | Planned |
-| TC-003 | Login with incorrect email and password | Neg | P1 | Error "Your email or password is incorrect!" | Planned |
-| TC-004 | Logout | Pos | P1 | User lands on login page | Planned |
-| TC-005 | Register with an already registered email | Neg | P1 | Error "Email Address already exist!" | Planned |
-| TC-101 | Login with correct email and wrong password | Neg | P2 | Login error shown | Planned |
-| TC-102 | Login with empty email and password | Neg | P2 | User stays on login page | Planned |
-| TC-103 | Signup with empty name or email | Neg | P2 | User stays on signup page | Planned |
-
-## 2. Products
+## 1. Home Page and Navigation
 
 | ID | Scenario | Type | Priority | Expected Result | Status |
 |---|---|---|---|---|---|
-| TC-006 | Open All Products page and view product list | Pos | P1 | Product list is visible | Planned |
-| TC-007 | Open product detail page | Pos | P1 | Name, category, price, availability, condition, brand visible | Planned |
-| TC-008 | Search product with a valid keyword | Pos | P1 | "SEARCHED PRODUCTS" shown with matching items | Planned |
-| TC-009 | View products by category | Pos | P2 | Category page opens with correct heading | Planned |
-| TC-010 | View products by brand | Pos | P2 | Brand page opens with brand products | Planned |
-| TC-011 | Add a review on a product | Pos | P3 | "Thank you for your review." shown | Planned |
-| TC-104 | Search with a keyword that matches nothing | Neg | P2 | No products shown, page does not break | Planned |
-| TC-105 | Search with special characters | Neg | P3 | No error page | Planned |
+| TC-001 | Open the home page | Pos | P1 | Page loads and the product list is visible | Planned |
+| TC-002 | Header menu shows Home, Categories, Contact and Sign in | Pos | P1 | All menu items are visible | Planned |
+| TC-003 | Open the Categories dropdown | Pos | P2 | Hand Tools, Power Tools, Other, Special Tools and Rentals are listed | Planned |
+| TC-004 | Open the Contact page from the menu | Pos | P2 | Contact form is shown | Planned |
+| TC-005 | Open the Sign in page from the menu | Pos | P1 | Login form is shown | Planned |
+| TC-006 | Go to the second page of products using pagination | Pos | P2 | A different set of products is shown | Planned |
 
-## 3. Cart
+## 2. Product Search, Sort and Filters
 
 | ID | Scenario | Type | Priority | Expected Result | Status |
 |---|---|---|---|---|---|
-| TC-012 | Add two products to cart | Pos | P1 | Both in cart with correct price, quantity, total | Planned |
-| TC-013 | Add product with quantity 4 from detail page | Pos | P1 | Cart shows quantity 4 | Planned |
-| TC-014 | Remove a product from cart | Pos | P1 | Product removed | Planned |
-| TC-015 | Add to cart from Recommended items | Pos | P2 | Product appears in cart | Planned |
-| TC-016 | Cart items remain after login | Pos | P2 | Same products visible after login | Planned |
-| TC-106 | Remove all products from cart | Neg | P2 | Empty cart message shown | Planned |
-| TC-107 | Verify cart total equals sum of price x quantity | Pos | P1 | Total is correct | Planned |
+| TC-007 | Search for a product using a valid keyword (for example "hammer") | Pos | P1 | Matching products are listed | Planned |
+| TC-008 | Search for a keyword with no matching product | Neg | P2 | No products are shown and the page does not break | Planned |
+| TC-009 | Search with special characters | Neg | P3 | No error page is shown | Planned |
+| TC-010 | Clear the search box | Pos | P3 | Full product list returns | Planned |
+| TC-011 | Sort products by name and by price | Pos | P2 | Products are ordered as selected | Planned |
+| TC-012 | Filter products by a category | Pos | P1 | Only products of that category are shown | Planned |
+| TC-013 | Filter products by a sub-category (for example Hammer) | Pos | P2 | Only matching products are shown | Planned |
+| TC-014 | Filter products by brand | Pos | P2 | Only products of that brand are shown | Planned |
+| TC-015 | Change the price range slider | Pos | P2 | Products outside the range are not shown | Planned |
+| TC-016 | Show only eco-friendly products | Pos | P3 | Product list changes according to the filter | Planned |
 
-## 4. Checkout and Orders
-
-| ID | Scenario | Type | Priority | Expected Result | Status |
-|---|---|---|---|---|---|
-| TC-016A | Place order: register during checkout | Pos | P1 | "Your order has been placed successfully!" | Planned |
-| TC-017 | Place order: register before checkout | Pos | P1 | Order placed successfully | Planned |
-| TC-018 | Place order: login before checkout | Pos | P1 | Order placed successfully | Planned |
-| TC-019 | Delivery and billing address match registration | Pos | P2 | Addresses match | Planned |
-| TC-020 | Download invoice after order | Pos | P2 | Invoice file downloaded | Planned |
-| TC-108 | Place order with empty card details | Neg | P2 | Order is not placed | Planned |
-
-## 5. Other Features
+## 3. Product Details
 
 | ID | Scenario | Type | Priority | Expected Result | Status |
 |---|---|---|---|---|---|
-| TC-021 | Submit Contact Us form with file upload | Pos | P2 | Success message shown | Planned |
-| TC-022 | Subscribe from home page footer | Pos | P3 | "You have been successfully subscribed!" | Planned |
-| TC-023 | Subscribe from cart page footer | Pos | P3 | Success message shown | Planned |
-| TC-024 | Scroll up using arrow button | Pos | P3 | Page scrolls to top | Planned |
+| TC-017 | Open a product from the list | Pos | P1 | Name, price, description and specifications are visible | Planned |
+| TC-018 | Product page shows related products | Pos | P3 | Related products list is visible | Planned |
+| TC-019 | Increase and decrease quantity with the plus and minus buttons | Pos | P2 | Quantity value changes correctly | Planned |
+| TC-020 | Try to set quantity below 1 | Neg | P2 | Quantity does not go below 1 | Planned |
+| TC-021 | Out-of-stock product is labelled on the list | Pos | P3 | Out of stock label is visible on the card | Planned |
 
-## 6. API Tests
+## 4. Shopping Cart
 
 | ID | Scenario | Type | Priority | Expected Result | Status |
 |---|---|---|---|---|---|
-| API-001 | GET all products list | Pos | P1 | Status 200, products in response | Planned |
-| API-002 | POST to products list | Neg | P2 | Status 405 | Planned |
-| API-003 | GET all brands list | Pos | P2 | Status 200 | Planned |
-| API-004 | POST search product with valid keyword | Pos | P1 | Status 200, matching products | Planned |
-| API-005 | POST search product without parameter | Neg | P1 | Status 400 | Planned |
-| API-006 | POST verify login with valid details | Pos | P1 | Status 200, "User exists!" | Planned |
-| API-007 | POST verify login with invalid details | Neg | P1 | Status 404, "User not found!" | Planned |
-| API-008 | POST verify login without email | Neg | P2 | Status 400 | Planned |
-| API-009 | POST create account | Pos | P1 | Status 201, "User created!" | Planned |
-| API-010 | DELETE account | Pos | P1 | Status 200, "Account deleted!" | Planned |
+| TC-022 | Add one product to the cart | Pos | P1 | Product appears in the cart | Planned |
+| TC-023 | Add a product with quantity 3 | Pos | P1 | Cart shows quantity 3 and correct total | Planned |
+| TC-024 | Add two different products | Pos | P1 | Both products are in the cart | Planned |
+| TC-025 | Verify cart total equals sum of price x quantity | Pos | P1 | Total is correct | Planned |
+| TC-026 | Change quantity inside the cart | Pos | P2 | Line total and cart total update | Planned |
+| TC-027 | Delete an item from the cart | Pos | P1 | Item is removed | Planned |
+| TC-028 | Open the cart when it is empty | Neg | P3 | Empty cart state is shown without errors | Planned |
+
+## 5. Authentication
+
+| ID | Scenario | Type | Priority | Expected Result | Status |
+|---|---|---|---|---|---|
+| TC-029 | Register a new user with valid dummy details | Pos | P1 | Account is created and user is taken to login | Planned |
+| TC-030 | Login with the new user's valid credentials | Pos | P1 | User reaches the account area | Planned |
+| TC-031 | Login with a valid email and a wrong password | Neg | P1 | Login fails with an error message | Planned |
+| TC-032 | Login with an unregistered email | Neg | P2 | Login fails with an error message | Planned |
+| TC-033 | Login with empty email and password | Neg | P2 | Validation messages are shown | Planned |
+| TC-034 | Register with an already registered email | Neg | P2 | Registration is rejected | Planned |
+| TC-035 | Register with required fields left empty | Neg | P2 | Validation messages are shown | Planned |
+| TC-036 | Logout | Pos | P1 | User is signed out and Sign in is shown again | Planned |
+| TC-037 | Password visibility (eye icon) on the login form | Pos | P3 | Password text is shown and hidden | Planned |
+
+## 6. Contact Form
+
+| ID | Scenario | Type | Priority | Expected Result | Status |
+|---|---|---|---|---|---|
+| TC-038 | Submit the contact form with valid details | Pos | P2 | Form is accepted and a confirmation is shown | Planned |
+| TC-039 | Submit the contact form with all fields empty | Neg | P2 | Validation messages are shown | Planned |
+| TC-040 | Submit the contact form with an invalid email | Neg | P2 | Email validation message is shown | Planned |
+
+## 7. Favourites and Compare
+
+| ID | Scenario | Type | Priority | Expected Result | Status |
+|---|---|---|---|---|---|
+| TC-041 | Add a product to favourites while logged in | Pos | P3 | Product appears in the favourites list | Planned |
+| TC-042 | Add a product to favourites while logged out | Neg | P3 | Behaviour is checked on the site and documented | Planned |
+| TC-043 | Compare a product from the product page | Pos | P3 | Comparison view opens | Planned |
+
+## 8. API Tests
+
+Endpoints and status codes are confirmed in the Swagger documentation (https://api.practicesoftwaretesting.com/api/documentation) before each test is written.
+
+| ID | Scenario | Type | Priority | Expected Result | Status |
+|---|---|---|---|---|---|
+| API-001 | GET products list | Pos | P1 | Success status and a list of products | Planned |
+| API-002 | GET a single product by id | Pos | P2 | Success status and the matching product | Planned |
+| API-003 | GET a product with an id that does not exist | Neg | P2 | Not found style error status | Planned |
+| API-004 | GET brands list | Pos | P2 | Success status and brands | Planned |
+| API-005 | GET categories list | Pos | P2 | Success status and categories | Planned |
+| API-006 | POST register a new user | Pos | P1 | User is created | Planned |
+| API-007 | POST login with valid credentials | Pos | P1 | Token is returned | Planned |
+| API-008 | POST login with wrong password | Neg | P1 | Login is rejected | Planned |
+| API-009 | GET current user details without a token | Neg | P2 | Request is rejected as unauthorised | Planned |

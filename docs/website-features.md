@@ -1,52 +1,56 @@
-# Application Under Test: Automation Exercise
+# Application Under Test: Practice Software Testing (Toolshop)
 
-**URL:** https://automationexercise.com/
-**Type:** E-commerce demo website (clothing store) built for automation practice.
+**URL:** https://practicesoftwaretesting.com/
+**Type:** E-commerce demo web application (hand and power tools shop) built for learning software testing and test automation.
+**Technology (as documented):** Angular front end, Laravel REST API, MariaDB database.
 
 ## 1. Product Catalog
-- 34 products across Women, Men and Kids categories.
-- Each product shows name, price (Rs.) and an "Add to cart" option.
-- Recommended items section on the home page.
+- Product cards on the home page with name, price and CO2 rating.
+- Out-of-stock products are labelled on the card.
+- Pagination across multiple pages.
 
-## 2. Navigation and Filters
-- Category filter: Women (Dress, Tops, Saree), Men (Tshirts, Jeans), Kids (Dress, Tops & Shirts).
-- Brand filter: Polo, H&M, Madame, Mast & Harbour, Babyhug, Allen Solly Junior, Kookie Kids, Biba.
-- Product search by name.
+## 2. Search, Sort and Filters
+- Search box for products by name.
+- Sorting of the product list.
+- Price range slider.
+- Filter by category (Hand Tools, Power Tools, Other) and sub-category.
+- Filter by brand.
+- Sustainability filter (eco-friendly products only).
 
 ## 3. Product Details
-- Name, category, price, availability, condition and brand.
-- Quantity selector.
-- "Write Your Review" form (name, email, review).
+- Product name, brand and category labels, price and description.
+- Quantity selector (plus and minus).
+- Add to cart, Add to favourites and Compare actions.
+- Specifications table and related products list.
 
-## 4. Shopping Cart
-- Add products from home, products, detail and recommended sections.
-- Remove products, verify price, quantity and total.
-- Cart contents persist after login.
+## 4. Shopping Cart and Checkout
+- Add products to the cart and change quantity.
+- Delete items from the cart.
+- Checkout flow with address details and payment options.
 
-## 5. User Account
-- Signup: name, email, then full account form (title, password, date of birth, address, country, state, city, zipcode, mobile number).
-- Login with valid and invalid credentials.
-- Duplicate email signup validation.
-- Logout and Delete Account.
+## 5. Navigation
+- Menu: Home, Categories (Hand Tools, Power Tools, Other, Special Tools, Rentals), Contact, Sign in and language selector.
+- Rentals section for rental products.
 
-## 6. Checkout and Orders
-- Three flows: register during checkout, register before checkout, login before checkout.
-- Delivery and billing address review, order comment.
-- Payment form: name on card, card number, CVC, expiry.
-- Order success confirmation and invoice download.
+## 6. User Account
+- Login with email and password, plus Sign in with Google.
+- Register a new account and Forgot password.
+- Customer account area: update profile, change password, invoices, favourites and contact messages.
 
-## 7. Other Pages
-- Contact Us form with file upload.
-- Newsletter subscription (home page and cart page).
-- Scroll-up arrow button.
+## 7. Contact Form
+- Fields: first name, last name, email, subject (dropdown) and message.
+- Optional file attachment.
 
-## 8. Public APIs (14)
-- Products list, brands list, search product.
-- Verify login (valid, invalid, missing parameters).
-- Create, update, delete account and get user details by email.
-- Unsupported methods return 405, missing parameters return 400.
+## 8. Public APIs
+- REST API documented with Swagger (https://api.practicesoftwaretesting.com/api/documentation).
+- GraphQL API for the same data (products, brands, categories, users, invoices, carts and favourites).
+
+## 9. Test Environment Notes
+- The application is a public demo. No real personal data is used in any test.
+- A separate "with bugs" version exists for bug hunting practice.
 
 ## Test Approach
 - Positive and negative scenarios for every feature above.
-- UI automation with Playwright + TypeScript, plus API tests.
-- Only dummy test data is used. No real personal information.
+- UI automation with Playwright and TypeScript using the Page Object Model.
+- API tests for the REST endpoints.
+- Dummy test data only.
