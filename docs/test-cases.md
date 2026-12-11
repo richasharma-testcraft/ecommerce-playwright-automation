@@ -15,7 +15,7 @@
 | TC-003 | Open the Categories dropdown | Pos | P2 | Hand Tools, Power Tools, Other, Special Tools and Rentals are listed | Automated |
 | TC-004 | Open the Contact page from the menu | Pos | P2 | Contact form is shown | Automated |
 | TC-005 | Open the Sign in page from the menu | Pos | P1 | Login form is shown | Automated |
-| TC-006 | Go to the second page of products using pagination | Pos | P2 | A different set of products is shown | Planned |
+| TC-006 | Go to the second page of products using pagination | Pos | P2 | A different set of products is sTC-028hown | Planned |
 
 ## 2. Product Search, Sort and Filters
 
@@ -30,7 +30,7 @@
 | TC-013 | Filter products by a sub-category (for example Hammer) | Pos | P2 | Only matching products are shown | Planned |
 | TC-014 | Filter products by brand | Pos | P2 | Only products of that brand are shown | Planned |
 | TC-015 | Change the price range slider | Pos | P2 | Products outside the range are not shown | Planned |
-| TC-016 | Show only eco-friendly products | Pos | P3 | Product list changes according to the filter | Planned |
+| TC-016 | Show only eco-friendly products | Pos | P3 | Product list changes according to the filter | Pl$1Automated |anned |
 
 ## 3. Product Details
 
@@ -46,13 +46,14 @@
 
 | ID | Scenario | Type | Priority | Expected Result | Status |
 |---|---|---|---|---|---|
-| TC-022 | Add one product to the cart | Pos | P1 | Product appears in the cart | Planned |
-| TC-023 | Add a product with quantity 3 | Pos | P1 | Cart shows quantity 3 and correct total | Planned |
+| TC-022 | Add one product to the cart | Pos | P1 | Product appears in the cart | Automated |
+| TC-023 | Add a product with quantity 3 | Pos | P1 | Cart shows quantity 3 | Automated |
 | TC-024 | Add two different products | Pos | P1 | Both products are in the cart | Planned |
 | TC-025 | Verify cart total equals sum of price x quantity | Pos | P1 | Total is correct | Planned |
 | TC-026 | Change quantity inside the cart | Pos | P2 | Line total and cart total update | Planned |
-| TC-027 | Delete an item from the cart | Pos | P1 | Item is removed | Planned |
+| TC-027 | Delete an item from the cart | Pos | P1 | Item is removed | Automated |
 | TC-028 | Open the cart when it is empty | Neg | P3 | Empty cart state is shown without errors | Planned |
+| TC-044 | Add Thor Hammer with quantity 2 (only one per customer is allowed) | Neg | P2 | Error says only one Thor Hammer can be in the cart | Automated |
 
 ## 5. Authentication
 

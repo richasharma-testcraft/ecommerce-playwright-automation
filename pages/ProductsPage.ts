@@ -25,6 +25,9 @@ export class ProductsPage {
   async openFirstProduct() {
     await this.productCards.first().click();
   }
+    async openProductByName(name: string) {
+    await this.productCards.filter({ hasText: name }).first().click();
+  }
 
   async verifyProductsVisible() {
     await expect(this.productCards.first()).toBeVisible();
