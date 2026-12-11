@@ -10,19 +10,19 @@
 
 | ID | Scenario | Type | Priority | Expected Result | Status |
 |---|---|---|---|---|---|
-| TC-001 | Open the home page | Pos | P1 | Page loads and the product list is visible | Planned |
-| TC-002 | Header menu shows Home, Categories, Contact and Sign in | Pos | P1 | All menu items are visible | Planned |
-| TC-003 | Open the Categories dropdown | Pos | P2 | Hand Tools, Power Tools, Other, Special Tools and Rentals are listed | Planned |
-| TC-004 | Open the Contact page from the menu | Pos | P2 | Contact form is shown | Planned |
-| TC-005 | Open the Sign in page from the menu | Pos | P1 | Login form is shown | Planned |
+| TC-001 | Open the home page | Pos | P1 | Page loads and the product list is visible | Automated |
+| TC-002 | Header menu shows Home, Categories, Contact and Sign in | Pos | P1 | All menu items are visible | Automated |
+| TC-003 | Open the Categories dropdown | Pos | P2 | Hand Tools, Power Tools, Other, Special Tools and Rentals are listed | Automated |
+| TC-004 | Open the Contact page from the menu | Pos | P2 | Contact form is shown | Automated |
+| TC-005 | Open the Sign in page from the menu | Pos | P1 | Login form is shown | Automated |
 | TC-006 | Go to the second page of products using pagination | Pos | P2 | A different set of products is shown | Planned |
 
 ## 2. Product Search, Sort and Filters
 
 | ID | Scenario | Type | Priority | Expected Result | Status |
 |---|---|---|---|---|---|
-| TC-007 | Search for a product using a valid keyword (for example "hammer") | Pos | P1 | Matching products are listed | Planned |
-| TC-008 | Search for a keyword with no matching product | Neg | P2 | No products are shown and the page does not break | Planned |
+| TC-007 | Search for a product using a valid keyword (for example "hammer") | Pos | P1 | Matching products are listed | Automated |
+| TC-008 | Search for a keyword with no matching product | Neg | P2 | No products are shown and the page does not break | Automated |
 | TC-009 | Search with special characters | Neg | P3 | No error page is shown | Planned |
 | TC-010 | Clear the search box | Pos | P3 | Full product list returns | Planned |
 | TC-011 | Sort products by name and by price | Pos | P2 | Products are ordered as selected | Planned |
@@ -36,7 +36,7 @@
 
 | ID | Scenario | Type | Priority | Expected Result | Status |
 |---|---|---|---|---|---|
-| TC-017 | Open a product from the list | Pos | P1 | Name, price, description and specifications are visible | Planned |
+| TC-017 | Open a product from the list | Pos | P1 | Name, price, description and specifications are visible | Automated |
 | TC-018 | Product page shows related products | Pos | P3 | Related products list is visible | Planned |
 | TC-019 | Increase and decrease quantity with the plus and minus buttons | Pos | P2 | Quantity value changes correctly | Planned |
 | TC-020 | Try to set quantity below 1 | Neg | P2 | Quantity does not go below 1 | Planned |

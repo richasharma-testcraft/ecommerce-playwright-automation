@@ -15,8 +15,10 @@ test.describe('Product search and details', () => {
     await expect(productsPage.productCards.first()).toContainText(/hammer/i);
   });
 
-  test('TC-008 search with a keyword that matches nothing', async () => {
+    test('TC-008 search with a keyword that matches nothing', async ({ page }) => {
     await productsPage.searchFor('zzzzqqqq');
+    await expect(page.getByText('Searched for: zzzzqqqq')).toBeVisible();
+    await expect(page.getByText('There are no products found.')).toBeVisible();
     await expect(productsPage.productCards).toHaveCount(0);
   });
 
